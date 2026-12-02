@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mathematics Quiz</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+    <h1 class="main-title">Mathematics Quiz</h1>
+
+    <!-- Home Screen -->
+    <div class="quiz-container" id="home-screen">
+
+        <p>Test your mathematical skills!</p>
+
+        <div class="instructions">
+            <h2>Quiz Instructions</h2>
+            <ul>
+                <li>30 mathematics questions</li>
+                <li>20 minutes to complete the quiz</li>
+                <li>You can skip questions and return to answer them later</li>
+                <li>You can go back and change your answers before submission</li>
+                <li>Your quiz will be automatically submitted when the timer reaches zero</li>
+                <li>You can also submit your quiz manually</li>
+            </ul>
+        </div>
+
+        <button id="start-btn">Start Quiz</button>
+    </div>
+
+    <!-- Quiz Screen -->
+    <div class="quiz-container" id="quiz-screen" style="display: none;">
+
+        <p id="timer">20:00</p>
+
+        <h2 id="question-number">Question 1 of 30</h2>
+
+        <p id="question-text"></p>
+
+        <div id="options-container"></div>
+
+        <div class="navigation-buttons">
+            <button id="previous-btn">Previous</button>
+            <button id="next-btn">Next</button>
+        </div>
+
+        <button id="submit-btn">Submit Quiz</button>
+
+    </div>
+
+    <!-- Results Screen -->
+    <div class="quiz-container" id="results-screen" style="display: none;">
+
+        <h2>Quiz Results</h2>
+
+        <p id="final-score"></p>
+        <p id="percentage"></p>
+        <p id="correct-count"></p>
+        <p id="incorrect-count"></p>
+        <p id="unanswered-count"></p>
+
+        <button id="restart-btn">Restart Quiz</button>
+
+    </div>
+
+</body>
+</html>
